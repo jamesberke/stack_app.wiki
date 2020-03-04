@@ -45,7 +45,7 @@
 | user_id          | integer   | foreign key, not null   |
 | parent_id        | string    | foreign key             |
 | body             | text      | not null                |
-| channel_id       | integer   | foreign key             |
+| channel_id       | integer   | foreign key, not null   |
 | timestamps       | datetime  | not null                |
 
 * `user_id` refers to the user who authored the message
