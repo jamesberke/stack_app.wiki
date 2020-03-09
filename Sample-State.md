@@ -6,14 +6,12 @@
       1: {
         id: 1,
         username: “",
-        email: “”,
-        channels: [1,3,5],
+        email: “”
       },
       2: {
         id: 2,
         username: “",
-        email: “”,
-        channels: [2,4,6],
+        email: “”
       }
     },
     channels: {
